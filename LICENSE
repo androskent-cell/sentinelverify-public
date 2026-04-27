@@ -1,0 +1,42 @@
+SentinelVerify — Proprietary Notice
+Copyright (c) 2026 Andros K. Blandon Barahona. All rights reserved.
+
+This repository is published as a public overview of the SentinelVerify
+project. The textual content (README, diagrams, descriptions, and any
+accompanying documentation) is provided for informational purposes only.
+
+ALL RIGHTS RESERVED. No license — express, implied, by estoppel, or
+otherwise — is granted under this notice. Without prior written
+permission from the copyright holder, you may NOT:
+
+  1. Reproduce, copy, or republish any portion of this content in any
+     form, in whole or in part, except for brief quotation with proper
+     attribution as permitted under the fair-use doctrine.
+  2. Create derivative works based on this content.
+  3. Use the SentinelVerify name, logo, taglines, or visual identity in
+     any commercial or promotional context.
+  4. Use the architectural concepts, threat-landscape analysis,
+     compliance framings, or roadmap structure described herein as the
+     basis for a competing product or service.
+  5. Redistribute this repository, in original or modified form,
+     publicly or privately, for any purpose.
+
+The SentinelVerify production software, model weights, reference
+corpora, evaluation harnesses, and operational tooling are maintained
+in private repositories and are NOT licensed for any external use.
+
+The trademarks, service marks, and trade names used in this overview
+(SentinelVerify and any associated identifiers) are the property of
+Andros K. Blandon Barahona. All third-party names referenced in the
+threat-landscape section are the property of their respective owners
+and are cited solely for informational and journalistic purposes.
+
+THIS CONTENT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+ACCURACY, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN
+CONNECTION WITH THIS CONTENT OR ITS USE.
+
+For pilot inquiries, partnerships, or licensing requests, contact:
+  androskent@gmail.com  ·  https://androsblandon.com
